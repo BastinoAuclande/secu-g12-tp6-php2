@@ -1,0 +1,83 @@
+/* style.css - Feuille de style (cours HTML/CSS) */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+/* Tableau */
+#tablePersons {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #fff;
+    margin-bottom: 20px;
+}
+
+#tablePersons th,
+#tablePersons td {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+#tablePersons thead th {
+    background-color: #0077b6;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Classes imposées (page 6 du TP) */
+.col_number { width: 60px; text-align: center; }
+.col_text   { width: 200px; }
+.col_chkbox { width: 60px; text-align: center; }
+
+#tablePersons tfoot td {
+    background-color: #e0e0e0;
+    font-weight: bold;
+}
+
+/* Formulaire */
+form {
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+form label {
+    display: inline-block;
+    width: 80px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="number"] {
+    padding: 5px;
+    margin-right: 10px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+}
+
+/* Boutons */
+.controls { margin-top: 15px; }
+
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    margin-right: 10px;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 4px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-console { background-color: #c9a227; }
+.btn-delete  { background-color: #d62828; }
+.btn-add     { background-color: #2a9d8f; }
+.btn-cancel  { background-color: #6c757d; }
+
+.btn:hover { opacity: 0.85; }
